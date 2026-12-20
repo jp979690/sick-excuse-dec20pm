@@ -4,6 +4,7 @@ import os
 
 TEXT = "I can't come in: my voice has filed for divorce from my body, and my blanket is the only witness willing to testify I look this bad."
 
+# The gate allows at most 160 characters including the final newline.
 assert len(TEXT) + 1 <= 160
 assert "\n" not in TEXT
 
